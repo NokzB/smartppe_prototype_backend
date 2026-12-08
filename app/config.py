@@ -137,3 +137,12 @@ ALERT_SEVERITY = {
     "fatigue": "warning",
     "ppe": "warning",
 }
+
+
+# --- Demo Mode ---
+# while the server runs, keeps the seeded demo miners looking live (on-duty) by
+# refreshing their last-reading timestamp. Set SMARTPPE_DEMO_MODE=0 to turn off.
+DEMO_MODE = os.environ.get("SMARTPPE_DEMO_MODE", "1") == "1"
+DEMO_HEARTBEAT_SECONDS = 30
+# Demo miners who should stay off duty (matches the seeder's off_duty scenario)
+DEMO_OFF_DUTY_IDS = {"MIN009"}

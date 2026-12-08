@@ -6,7 +6,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:14.214835+00:00"
+    "timestamp": "2026-11-29T08:20:33.048584+00:00"
   },
   {
     "serial_number": "HLM-MIN001",
@@ -15,7 +15,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:14.258216+00:00"
+    "timestamp": "2026-11-29T08:20:33.074596+00:00"
   },
   {
     "serial_number": "GAS-MIN001",
@@ -24,7 +24,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:14.315907+00:00"
+    "timestamp": "2026-11-29T08:20:33.137725+00:00"
   },
   {
     "serial_number": "VST-MIN001",
@@ -33,7 +33,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:14.699511+00:00"
+    "timestamp": "2026-11-29T08:20:33.174810+00:00"
   },
   {
     "serial_number": "BOOT-MIN001",
@@ -42,7 +42,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:14.811424+00:00"
+    "timestamp": "2026-11-29T08:20:33.207385+00:00"
   },
   {
     "serial_number": "GLV-MIN001",
@@ -51,7 +51,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:14.875101+00:00"
+    "timestamp": "2026-11-29T08:20:33.456709+00:00"
   },
   {
     "serial_number": "GLS-MIN001",
@@ -60,7 +60,7 @@
     "action": "assigned",
     "condition_at_action": "used",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:15.031672+00:00"
+    "timestamp": "2026-11-29T08:20:33.801094+00:00"
   },
   {
     "serial_number": "SW-MIN002",
@@ -69,7 +69,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:15.092362+00:00"
+    "timestamp": "2026-11-29T08:20:34.075727+00:00"
   },
   {
     "serial_number": "HLM-MIN002",
@@ -78,7 +78,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:15.396007+00:00"
+    "timestamp": "2026-11-29T08:20:34.711785+00:00"
   },
   {
     "serial_number": "GAS-MIN002",
@@ -87,7 +87,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:15.543482+00:00"
+    "timestamp": "2026-11-29T08:20:34.740661+00:00"
   },
   {
     "serial_number": "VST-MIN002",
@@ -96,7 +96,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:15.896373+00:00"
+    "timestamp": "2026-11-29T08:20:34.871377+00:00"
   },
   {
     "serial_number": "BOOT-MIN002",
@@ -105,7 +105,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:16.328135+00:00"
+    "timestamp": "2026-11-29T08:20:35.116732+00:00"
   },
   {
     "serial_number": "GLV-MIN002",
@@ -114,7 +114,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:16.395776+00:00"
+    "timestamp": "2026-11-29T08:20:35.265595+00:00"
   },
   {
     "serial_number": "GLS-MIN002",
@@ -123,7 +123,7 @@
     "action": "assigned",
     "condition_at_action": "used",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:16.453255+00:00"
+    "timestamp": "2026-11-29T08:20:35.599843+00:00"
   },
   {
     "serial_number": "SW-MIN003",
@@ -132,7 +132,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:16.513908+00:00"
+    "timestamp": "2026-11-29T08:20:35.730953+00:00"
   },
   {
     "serial_number": "HLM-MIN003",
@@ -141,7 +141,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:16.751795+00:00"
+    "timestamp": "2026-11-29T08:20:35.803227+00:00"
   },
   {
     "serial_number": "GAS-MIN003",
@@ -150,7 +150,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:16.840600+00:00"
+    "timestamp": "2026-11-29T08:20:36.294863+00:00"
   },
   {
     "serial_number": "VST-MIN003",
@@ -159,7 +159,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:16.952777+00:00"
+    "timestamp": "2026-11-29T08:20:36.413033+00:00"
   },
   {
     "serial_number": "BOOT-MIN003",
@@ -168,7 +168,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:17.046612+00:00"
+    "timestamp": "2026-11-29T08:20:36.497011+00:00"
   },
   {
     "serial_number": "GLV-MIN003",
@@ -177,7 +177,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:17.148116+00:00"
+    "timestamp": "2026-11-29T08:20:37.184385+00:00"
   },
   {
     "serial_number": "GLS-MIN003",
@@ -186,7 +186,7 @@
     "action": "assigned",
     "condition_at_action": "used",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:17.273956+00:00"
+    "timestamp": "2026-11-29T08:20:37.221403+00:00"
   },
   {
     "serial_number": "SW-MIN004",
@@ -195,7 +195,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:17.416294+00:00"
+    "timestamp": "2026-11-29T08:20:37.329875+00:00"
   },
   {
     "serial_number": "HLM-MIN004",
@@ -204,7 +204,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:17.501036+00:00"
+    "timestamp": "2026-11-29T08:20:37.539875+00:00"
   },
   {
     "serial_number": "GAS-MIN004",
@@ -213,7 +213,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:17.587070+00:00"
+    "timestamp": "2026-11-29T08:20:37.646020+00:00"
   },
   {
     "serial_number": "VST-MIN004",
@@ -222,7 +222,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:18.162300+00:00"
+    "timestamp": "2026-11-29T08:20:38.051901+00:00"
   },
   {
     "serial_number": "BOOT-MIN004",
@@ -231,7 +231,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:18.386907+00:00"
+    "timestamp": "2026-11-29T08:20:38.415664+00:00"
   },
   {
     "serial_number": "GLV-MIN004",
@@ -240,7 +240,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:18.468616+00:00"
+    "timestamp": "2026-11-29T08:20:38.506856+00:00"
   },
   {
     "serial_number": "GLS-MIN004",
@@ -249,7 +249,7 @@
     "action": "assigned",
     "condition_at_action": "used",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:18.553539+00:00"
+    "timestamp": "2026-11-29T08:20:38.689829+00:00"
   },
   {
     "serial_number": "SW-MIN005",
@@ -258,7 +258,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:18.661019+00:00"
+    "timestamp": "2026-11-29T08:20:39.076359+00:00"
   },
   {
     "serial_number": "HLM-MIN005",
@@ -267,7 +267,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:18.744722+00:00"
+    "timestamp": "2026-11-29T08:20:39.492723+00:00"
   },
   {
     "serial_number": "GAS-MIN005",
@@ -276,7 +276,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:18.940482+00:00"
+    "timestamp": "2026-11-29T08:20:39.721006+00:00"
   },
   {
     "serial_number": "VST-MIN005",
@@ -285,7 +285,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:19.023759+00:00"
+    "timestamp": "2026-11-29T08:20:39.849498+00:00"
   },
   {
     "serial_number": "BOOT-MIN005",
@@ -294,7 +294,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:19.162563+00:00"
+    "timestamp": "2026-11-29T08:20:40.352338+00:00"
   },
   {
     "serial_number": "GLV-MIN005",
@@ -303,7 +303,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:19.244304+00:00"
+    "timestamp": "2026-11-29T08:20:40.625218+00:00"
   },
   {
     "serial_number": "GLS-MIN005",
@@ -312,7 +312,7 @@
     "action": "assigned",
     "condition_at_action": "used",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:19.347814+00:00"
+    "timestamp": "2026-11-29T08:20:40.812950+00:00"
   },
   {
     "serial_number": "SW-MIN006",
@@ -321,7 +321,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:19.497325+00:00"
+    "timestamp": "2026-11-29T08:20:41.257869+00:00"
   },
   {
     "serial_number": "HLM-MIN006",
@@ -330,7 +330,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:19.618230+00:00"
+    "timestamp": "2026-11-29T08:20:42.106073+00:00"
   },
   {
     "serial_number": "GAS-MIN006",
@@ -339,7 +339,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:19.777666+00:00"
+    "timestamp": "2026-11-29T08:20:42.564667+00:00"
   },
   {
     "serial_number": "VST-MIN006",
@@ -348,7 +348,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:19.902385+00:00"
+    "timestamp": "2026-11-29T08:20:42.908613+00:00"
   },
   {
     "serial_number": "BOOT-MIN006",
@@ -357,7 +357,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:20.028707+00:00"
+    "timestamp": "2026-11-29T08:20:43.013177+00:00"
   },
   {
     "serial_number": "GLV-MIN006",
@@ -366,7 +366,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:20.133552+00:00"
+    "timestamp": "2026-11-29T08:20:43.200760+00:00"
   },
   {
     "serial_number": "GLS-MIN006",
@@ -375,7 +375,7 @@
     "action": "assigned",
     "condition_at_action": "used",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:20.228919+00:00"
+    "timestamp": "2026-11-29T08:20:43.369607+00:00"
   },
   {
     "serial_number": "SW-MIN007",
@@ -384,7 +384,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:20.355757+00:00"
+    "timestamp": "2026-11-29T08:20:43.532959+00:00"
   },
   {
     "serial_number": "HLM-MIN007",
@@ -393,7 +393,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:21.374375+00:00"
+    "timestamp": "2026-11-29T08:20:44.208149+00:00"
   },
   {
     "serial_number": "GAS-MIN007",
@@ -402,7 +402,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:21.645730+00:00"
+    "timestamp": "2026-11-29T08:20:44.470245+00:00"
   },
   {
     "serial_number": "VST-MIN007",
@@ -411,7 +411,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:21.792384+00:00"
+    "timestamp": "2026-11-29T08:20:45.164627+00:00"
   },
   {
     "serial_number": "BOOT-MIN007",
@@ -420,7 +420,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:22.008288+00:00"
+    "timestamp": "2026-11-29T08:20:45.945377+00:00"
   },
   {
     "serial_number": "GLV-MIN007",
@@ -429,7 +429,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:22.153950+00:00"
+    "timestamp": "2026-11-29T08:20:48.566076+00:00"
   },
   {
     "serial_number": "GLS-MIN007",
@@ -438,7 +438,7 @@
     "action": "assigned",
     "condition_at_action": "used",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:22.265495+00:00"
+    "timestamp": "2026-11-29T08:20:49.306516+00:00"
   },
   {
     "serial_number": "SW-MIN008",
@@ -447,7 +447,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:22.585099+00:00"
+    "timestamp": "2026-11-29T08:20:49.829508+00:00"
   },
   {
     "serial_number": "HLM-MIN008",
@@ -456,7 +456,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:22.691619+00:00"
+    "timestamp": "2026-11-29T08:20:50.351996+00:00"
   },
   {
     "serial_number": "GAS-MIN008",
@@ -465,7 +465,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:22.818638+00:00"
+    "timestamp": "2026-11-29T08:20:50.571578+00:00"
   },
   {
     "serial_number": "VST-MIN008",
@@ -474,7 +474,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:22.965232+00:00"
+    "timestamp": "2026-11-29T08:20:50.674960+00:00"
   },
   {
     "serial_number": "BOOT-MIN008",
@@ -483,7 +483,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:23.084504+00:00"
+    "timestamp": "2026-11-29T08:20:50.920587+00:00"
   },
   {
     "serial_number": "GLV-MIN008",
@@ -492,7 +492,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:23.179900+00:00"
+    "timestamp": "2026-11-29T08:20:51.007197+00:00"
   },
   {
     "serial_number": "GLS-MIN008",
@@ -501,7 +501,7 @@
     "action": "assigned",
     "condition_at_action": "used",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:23.558807+00:00"
+    "timestamp": "2026-11-29T08:20:51.348919+00:00"
   },
   {
     "serial_number": "SW-MIN009",
@@ -510,7 +510,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:23.902763+00:00"
+    "timestamp": "2026-11-29T08:20:51.873103+00:00"
   },
   {
     "serial_number": "HLM-MIN009",
@@ -519,7 +519,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:24.346348+00:00"
+    "timestamp": "2026-11-29T08:20:52.239128+00:00"
   },
   {
     "serial_number": "GAS-MIN009",
@@ -528,7 +528,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:24.663254+00:00"
+    "timestamp": "2026-11-29T08:20:52.831126+00:00"
   },
   {
     "serial_number": "VST-MIN009",
@@ -537,7 +537,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:24.913259+00:00"
+    "timestamp": "2026-11-29T08:20:53.226522+00:00"
   },
   {
     "serial_number": "BOOT-MIN009",
@@ -546,7 +546,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:25.040916+00:00"
+    "timestamp": "2026-11-29T08:20:54.381027+00:00"
   },
   {
     "serial_number": "GLV-MIN009",
@@ -555,7 +555,7 @@
     "action": "assigned",
     "condition_at_action": "new",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:25.228807+00:00"
+    "timestamp": "2026-11-29T08:20:54.717835+00:00"
   },
   {
     "serial_number": "GLS-MIN009",
@@ -564,7 +564,7 @@
     "action": "assigned",
     "condition_at_action": "used",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:25.369617+00:00"
+    "timestamp": "2026-11-29T08:20:54.961541+00:00"
   },
   {
     "serial_number": "HLM-OLD-01",
@@ -573,7 +573,7 @@
     "action": "assigned",
     "condition_at_action": "used",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:25.590279+00:00"
+    "timestamp": "2026-11-29T08:20:56.115924+00:00"
   },
   {
     "serial_number": "HLM-OLD-01",
@@ -582,7 +582,7 @@
     "action": "returned",
     "condition_at_action": "damaged",
     "notes": "Visor cracked after rockfall",
-    "timestamp": "2026-11-24T09:31:25.683084+00:00"
+    "timestamp": "2026-11-29T08:20:56.692238+00:00"
   },
   {
     "serial_number": "BOOT-OLD-01",
@@ -591,7 +591,7 @@
     "action": "assigned",
     "condition_at_action": "used",
     "notes": "Demo issue",
-    "timestamp": "2026-11-24T09:31:25.813563+00:00"
+    "timestamp": "2026-11-29T08:20:57.634461+00:00"
   },
   {
     "serial_number": "BOOT-OLD-01",
@@ -600,7 +600,7 @@
     "action": "returned",
     "condition_at_action": "damaged",
     "notes": "Sole separated",
-    "timestamp": "2026-11-24T09:31:25.890512+00:00"
+    "timestamp": "2026-11-29T08:20:58.551077+00:00"
   },
   {
     "serial_number": "BOOT-OLD-01",
@@ -609,6 +609,6 @@
     "action": "refurbished",
     "condition_at_action": "refurbished",
     "notes": "Resoled by workshop",
-    "timestamp": "2026-11-24T09:31:26.014445+00:00"
+    "timestamp": "2026-11-29T08:20:59.332092+00:00"
   }
 ]

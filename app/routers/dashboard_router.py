@@ -1,7 +1,8 @@
 from fastapi import APIRouter, Depends, HTTPException, status as http_status
+from datetime import datetime, timezone
 
-from app.config import ALERTS_FILE, READINGS_FILE, USERS_FILE
-from app.models import Alert, Baseline, DashboardRow, MinerDetail, MinerSummary, CurrentLocation, LocationHistoryEntry
+from app.config import ALERTS_FILE, READINGS_FILE, USERS_FILE, EQUIPMENT_FILE
+from app.models import Alert, Baseline, DashboardRow, MinerDetail, MinerSummary, CurrentLocation, LocationHistoryEntry, DashboardSummary
 from app.security import require_roles
 from app.services.user_service import set_baseline
 from app.services.wearable_service import is_on_duty
@@ -170,3 +171,60 @@ def miner_location_history(
         if not target or target.get("supervisor_id") != user["employee_id"]:
             raise HTTPException(http_status.HTTP_403_FORBIDDEN, "Not one of your assigned miners")
     return get_location_history(employee_id)
+
+
+def _build_summary(supervisor_filter: str | None, include_maintenance: bool) -> DashboardSummary:
+    users = read(USERS_FILE) or []
+    readings = read(READINGS_FILE) or {}
+    equipment = read(EQUIPMENT_FILE) or {}
+    alerts = read(ALERTS_FILE) or []
+    
+    miners = [
+        u for u in users
+        if u["role"] == "miner"
+        and (supervisor_filter is None or u.get("supervisor_id") == supervisor_filter)
+    ]
+    miner_ids = {u["employee_id"] for u in miners}
+    
+    on_duty_ids = {
+        m for m in miner_ids
+        if is_on_duty((readings.get(m) or {}).get("timestamp"))
+    }
+    critical = sum(
+        1 for m in miner_ids if (readings.get(m) or {}).get("status") == "critical"
+    )
+    equipment_online = sum(
+        1 for item in equipment.values()
+        if item.get("status") == "assigned" and item.get("assigned_to") in on_duty_ids
+    )
+    maintenance_due = None
+    if include_maintenance:
+        maintenance_due = sum(1 for item in equipment.values() if item.get("status") == "damaged")
+    
+    alert_incidents = sum(
+        1 for a in alerts
+        if not a.get("acknowledged")
+        and (supervisor_filter is None or a["employee_id"] in miner_ids)
+    )
+    
+    return DashboardSummary(
+        total_workers=len(miners),
+        active_workers=len(on_duty_ids),
+        critical_workers=critical,
+        equipment_online=equipment_online,
+        maintenance_due=maintenance_due,
+        alert_incidents=alert_incidents,
+        generated_at=datetime.now(timezone.utc)
+    )
+
+@router.get("admin/summary", response_model=DashboardSummary)
+def admin_summary(user: dict = Depends(require_roles("admin"))):
+    return _build_summary(supervisor_filter=None, include_maintenance=True)
+
+
+@router.get("supervisor/summary", response_model=DashboardSummary)
+def supervisor_summary(user: dict = Depends(require_roles("supervisor", "admin"))):
+    #supervisors can only see their own miners
+    if user["role"] == "supervisor":
+        return _build_summary(supervisor_rilter=user["employee_id"], include_maintenance=False)
+    return _build_summary(supervisor_filter=None, include_maintenance=True)

@@ -1,10 +1,10 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.config import ALERTS_FILE, HISTORY_FILE, READINGS_FILE, USERS_FILE, DATA_DIR, EQUIPMENT_FILE, ASSIGNMENTS_FILE, REVOKED_TOKENS_FILE, WEARABLES_FILE
+from app.config import ALERTS_FILE, HISTORY_FILE, READINGS_FILE, USERS_FILE, DATA_DIR, EQUIPMENT_FILE, ASSIGNMENTS_FILE, REVOKED_TOKENS_FILE, WEARABLES_FILE, DEMO_MODE
 from app.storage import ensure_file
 from app.routers import auth_router, wearable_router, dashboard_router, inventory_router, employee_router
-
+from app.services.demo_service import start_demo_heartbeat
 
 app = FastAPI(
     title="SmartPPE Prototype API",
@@ -44,6 +44,9 @@ ensure_file(EQUIPMENT_FILE, {})
 ensure_file(ASSIGNMENTS_FILE, [])
 ensure_file(REVOKED_TOKENS_FILE, [])
 ensure_file(WEARABLES_FILE, {})
+
+if DEMO_MODE:
+    start_demo_heartbeat()
 
 
 app.include_router(auth_router.router)
