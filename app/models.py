@@ -147,7 +147,17 @@ class CurrentLocation(BaseModel):
     location: Optional[str] = None
     on_duty: bool
     last_update: Optional[datetime] = None
-    
+
+
+class DashboardSummary(BaseModel):
+    total_workers: int
+    active_workers: int
+    critical_workers: int
+    equipment_online: int
+    maintenance_due: Optional[int] = None
+    alert_incidents: int
+    generated_at: Optional[datetime] = None
+
     
 class PPEStatus(BaseModel):
     helmet: Optional[bool] = None
@@ -264,7 +274,7 @@ class EquipmentItem(BaseModel):
     manufacturer: str
     status: EquipmentStatus = "in_stock"
     assigned_to: Optional[str] = None
-    assigned_date: datetime
+    assigned_date: Optional[datetime] = None
     storage_location: Optional[str] = None
     
 class EquipmentImportResult(BaseModel):

@@ -7,7 +7,7 @@
     "email": "thabo.nkosi@minecorp.co.za",
     "phone": "0820000000",
     "area": null,
-    "password_hash": "$2b$12$8ds8YZW4EznO4mjptMasHea1hKBdG2Ekuacqo6KuBqn5IW3w9xjLq",
+    "password_hash": "$2b$12$8SMSDMGBZA95bIDwhpql2uxpvtXHxDPZqSzW5ap7ntke/WdWs75c2",
     "company_name": "MineCorp (Pty) Ltd",
     "baseline": {
       "bpm_min": 60,
@@ -24,7 +24,7 @@
     "email": "pieter.vanwyk@minecorp.co.za",
     "phone": "0820000001",
     "area": "Shaft-A",
-    "password_hash": "$2b$12$fYn5J.gRFURuU96Mv92xTO7xEmr.XdAMhbuHp8R2MHgn2ric228Hq",
+    "password_hash": "$2b$12$oTJ4Cn6stqBd3QG.Ucb.3.bTS/lVhC62Q3Qj0IU8uIUCGY.aHra1W",
     "company_name": "MineCorp (Pty) Ltd",
     "baseline": {
       "bpm_min": 60,
@@ -41,7 +41,7 @@
     "email": "lindiwe.dube@minecorp.co.za",
     "phone": "0820000002",
     "area": "Shaft-B",
-    "password_hash": "$2b$12$c82N3JUKq6eSXg9vM7u3L.A7zp2DpAixwTtH75KwRm5oACD1U3iQW",
+    "password_hash": "$2b$12$2v7YTznIss9UUTLntaXvTu68jnhQJYtCzXsHkagR0khTDw80TOWji",
     "company_name": "MineCorp (Pty) Ltd",
     "baseline": {
       "bpm_min": 60,
@@ -58,7 +58,7 @@
     "email": "sipho.mokoena@minecorp.co.za",
     "phone": "0820000003",
     "area": "Shaft-A",
-    "password_hash": "$2b$12$bwWCJEyu84crwffZ2A6BQOiOZgczgxrSX5n/My1iNgvGKRxBCitnC",
+    "password_hash": "$2b$12$3YR8pU30McZp2BkFq8mjGO2k0JJq3IZFVTjurIBA.1Fg0WROS0CBe",
     "company_name": "MineCorp (Pty) Ltd",
     "baseline": {
       "bpm_min": 60,
@@ -75,7 +75,7 @@
     "email": "nomsa.khumalo@minecorp.co.za",
     "phone": "0820000004",
     "area": "Shaft-A",
-    "password_hash": "$2b$12$PA95YZjyzACqEzdUky0V0O2fuNSkEjvVT0S2/ZfGxpsNEU/mQNH8m",
+    "password_hash": "$2b$12$YZnz6In91i57baR1V1T0QeeJ5YNspcTv1dpHfKqjoGxgasaxF5bOe",
     "company_name": "MineCorp (Pty) Ltd",
     "baseline": {
       "bpm_min": 60,
@@ -92,7 +92,7 @@
     "email": "johan.botha@minecorp.co.za",
     "phone": "0820000005",
     "area": "Shaft-A",
-    "password_hash": "$2b$12$/nEjck3hMZlJDOjFN8jNCOxfItKnti/bfpwRy6.WsZ1s5ID0lr5Pm",
+    "password_hash": "$2b$12$rWCiKmTEV8U9nwRdtVtSc.E99NoVi/jVbt/Q9L7/I1nOFLHP/oHC2",
     "company_name": "MineCorp (Pty) Ltd",
     "baseline": {
       "bpm_min": 60,
@@ -109,7 +109,7 @@
     "email": "themba.zulu@minecorp.co.za",
     "phone": "0820000006",
     "area": "Shaft-A",
-    "password_hash": "$2b$12$Pr9cBegFkMHhpsjDBVx10uV0pHJZl4VK2eCKOR/A.8QxhJh8BbZzm",
+    "password_hash": "$2b$12$8T8Zv1opFurJQA/XPDa6te5AnxcGIcGX6KemDKcjavFIrm8iUTKSm",
     "company_name": "MineCorp (Pty) Ltd",
     "baseline": {
       "bpm_min": 60,
@@ -126,7 +126,7 @@
     "email": "ayanda.ndlovu@minecorp.co.za",
     "phone": "0820000007",
     "area": "Shaft-B",
-    "password_hash": "$2b$12$fsrqSbG6Cg/kI0QsvzwUzOV3TWi5924jefL8JCyhZghyC.ZO43qbC",
+    "password_hash": "$2b$12$MRKRisiDJ7XK5JG8By3py.Wg6u4h5lxz7OCTdSFTGY89v7CYSYhK6",
     "company_name": "MineCorp (Pty) Ltd",
     "baseline": {
       "bpm_min": 60,
@@ -143,7 +143,7 @@
     "email": "karabo.molefe@minecorp.co.za",
     "phone": "0820000008",
     "area": "Shaft-B",
-    "password_hash": "$2b$12$4HL2G6ROf1xuqPonyOvr8eJcrG3Ejckv5eUXjoXLCqtW420YvhPYu",
+    "password_hash": "$2b$12$jWw53AHY.WxyGiRvJk6bru/juL3qJyMEg6TiFiFjW8/kRAjMy716y",
     "company_name": "MineCorp (Pty) Ltd",
     "baseline": {
       "bpm_min": 60,
@@ -160,7 +160,7 @@
     "email": "fatima.patel@minecorp.co.za",
     "phone": "0820000009",
     "area": "Shaft-B",
-    "password_hash": "$2b$12$.KOyV7RHSPKSs3OZ/205XunFXqY9q5yJgAgpv2pB0TzKZYpcdBqDm",
+    "password_hash": "$2b$12$5lWxTuWXxld9VutwSdvpnuQAdq4Wf/W2.BRq.2q5./jp.zlZfgICe",
     "company_name": "MineCorp (Pty) Ltd",
     "baseline": {
       "bpm_min": 60,
@@ -177,7 +177,7 @@
     "email": "lerato.sithole@minecorp.co.za",
     "phone": "0820000010",
     "area": "Shaft-B",
-    "password_hash": "$2b$12$8YCy7cjkMN3EmGPA5QAv.Or.Ucon9ii/WVx5xiV/spdyQGZRjAU/y",
+    "password_hash": "$2b$12$kvMMQ6U1VT0bqaDLgoBP8Om5SOVhMEUN7kK2QREEGAuQSHjYnruIq",
     "company_name": "MineCorp (Pty) Ltd",
     "baseline": {
       "bpm_min": 60,
@@ -194,7 +194,7 @@
     "email": "bongani.dlamini@minecorp.co.za",
     "phone": "0820000011",
     "area": "Shaft-A",
-    "password_hash": "$2b$12$iOhua6m0JtyzW2lEBRySS.9rTy4G5YUE81ioU41QlLMKbtgzwDh0q",
+    "password_hash": "$2b$12$fUOqE8WI3/WN1F4.DBdkX.cThjgMd0DDzN8rdKEAgGQhSl7lfJJse",
     "company_name": "MineCorp (Pty) Ltd",
     "baseline": {
       "bpm_min": 60,
