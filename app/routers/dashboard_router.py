@@ -217,12 +217,12 @@ def _build_summary(supervisor_filter: str | None, include_maintenance: bool) -> 
         generated_at=datetime.now(timezone.utc)
     )
 
-@router.get("admin/summary", response_model=DashboardSummary)
+@router.get("/admin/summary", response_model=DashboardSummary)
 def admin_summary(user: dict = Depends(require_roles("admin"))):
     return _build_summary(supervisor_filter=None, include_maintenance=True)
 
 
-@router.get("supervisor/summary", response_model=DashboardSummary)
+@router.get("/supervisor/summary", response_model=DashboardSummary)
 def supervisor_summary(user: dict = Depends(require_roles("supervisor", "admin"))):
     #supervisors can only see their own miners
     if user["role"] == "supervisor":
